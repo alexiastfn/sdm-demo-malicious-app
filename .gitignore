@@ -13,3 +13,5 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+/sdm-demo-legit-app/*
