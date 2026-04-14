@@ -11,17 +11,6 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MaliciousApp">
-<!--        <activity-->
-<!--            android:name=".MainActivity"-->
-<!--            android:exported="true"-->
-<!--            android:label="@string/app_name"-->
-<!--            android:theme="@style/Theme.MaliciousApp">-->
-<!--            <intent-filter>-->
-<!--                <action android:name="android.intent.action.MAIN" />-->
-
-<!--                <category android:name="android.intent.category.LAUNCHER" />-->
-<!--            </intent-filter>-->
-<!--        </activity>-->
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -32,9 +21,13 @@
             </intent-filter>
 
             <intent-filter>
+<!--                afisare date user-->
                 <action android:name="android.intent.action.VIEW"/>
+<!--                categorie necesara pt ca SO-ul sa ia in considerare componenta curenta cand rezvolva un implicit intent-->
                 <category android:name="android.intent.category.DEFAULT"/>
+<!--componenta poate fi lansata dintr un context web (browser/app care gestioneaza link uri)-->
                 <category android:name="android.intent.category.BROWSABLE"/>
+<!--                filtreaza tipul de date acceptate cu scheme-->
                 <data android:scheme="https"/>
             </intent-filter>
 
