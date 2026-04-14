@@ -7,7 +7,7 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
-        android:label="Notes Sync"
+        android:label="UPB Sync"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MaliciousApp">
@@ -28,6 +28,7 @@
 <!--componenta poate fi lansata dintr un context web (browser/app care gestioneaza link uri)-->
                 <category android:name="android.intent.category.BROWSABLE"/>
 
+<!--                date trimise de alte aplicatii-->
                 <action android:name="android.intent.action.SEND"/>
 <!--                filtreaza tipul de date acceptate cu scheme-->
 <!--                <data android:scheme="upbmoodle"/>-->
